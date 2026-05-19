@@ -1,0 +1,17 @@
+[project]
+name = "nutritionist-agent"
+version = "0.1.0"
+description = "Nutritionist agent code."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi==0.136.1",
+    "uvicorn==0.46.0",
+    "pydantic==2.13.3",
+    "strands-agents==1.37.0",
+    "mcp==1.27.0",
+    "boto3==1.42.96",
+    "mcp-proxy-for-aws==1.4.0",
+    "httpx-aws-auth==4.1.1",
+    "tenacity==9.1.4"
+]

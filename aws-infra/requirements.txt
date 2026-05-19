@@ -1,0 +1,15 @@
+# AWS CDK Core Library
+aws-cdk-lib>=2.248.0,<3.0.0
+
+# Constructs library
+constructs>=10.6.0,<11.0.0
+
+# Alpha module for automated Lambda bundling (required for src/lambda/requirements.txt)
+aws-cdk.aws-lambda-python-alpha>=2.148.0a0
+
+# Alpha module for Bedrock Agent Core
+aws-cdk.aws-bedrock-agentcore-alpha>=2.237.1a0
+
+# Database drivers for potential local testing or utility scripts
+psycopg[binary]==3.3.4
+boto3==1.43.3
